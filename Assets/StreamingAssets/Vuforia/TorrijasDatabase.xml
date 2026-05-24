@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="activadorpan" size="0.200000 0.200000" />
+    <ImageTarget name="activadorplato" size="0.200000 0.200000" />
+    <ImageTarget name="activadorsarten" size="0.200000 0.200000" />
+    <ImageTarget name="activadorbandeja" size="0.200000 0.200000" />
+    <ImageTarget name="activadorhuevo" size="0.200000 0.200000" />
+    <ImageTarget name="activadorcanela" size="0.200000 0.200000" />
+    <ImageTarget name="activadorazucar" size="0.200000 0.200000" />
+    <ImageTarget name="activadoraceite" size="0.200000 0.200000" />
+    <ImageTarget name="activadorleche" size="0.200000 0.200000" />
+  </Tracking>
+</QCARConfig>
